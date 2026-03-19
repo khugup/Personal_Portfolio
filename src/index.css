@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Ensure components are above particles */
+.navbar, .hero, .projects, .about-me, .skills, .contact {
+  position: relative;
+  z-index: 10;
+}
